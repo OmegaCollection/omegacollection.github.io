@@ -34,3 +34,14 @@
 .file-guide{padding-top:86px;padding-bottom:18px}.file-guide-heading{max-width:850px;margin-bottom:28px}.file-guide-heading h2{font-size:clamp(28px,3vw,40px)}.file-guide-heading p,.file-guide-card p{color:var(--muted)}.file-guide-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.file-guide-card{background:linear-gradient(145deg,#19171c,#111115);border:1px solid #50303a;border-radius:16px;padding:28px;min-width:0}.file-guide-card h3{margin-bottom:15px}.file-guide-card strong{color:var(--text)}.file-guide-card code,.file-guide-note code{color:#ff8b92;font-size:.94em;overflow-wrap:anywhere}.file-guide-example{margin-bottom:0}.file-guide-tree{background:#0b0b0f;border:1px solid #34262b;border-radius:10px;padding:16px;overflow-x:auto;line-height:1.65;font-size:13px;color:#e5dfe1}.file-guide-tree code{color:inherit;overflow-wrap:normal}.file-guide-note{margin:18px 0 0;padding:20px 22px;border-left:3px solid var(--red);background:#1b1519;border-radius:0 10px 10px 0;color:#c5bdc1}.file-guide-note strong{color:#fff}@media(max-width:680px){.file-guide{padding-top:65px;padding-bottom:0}.file-guide-grid{grid-template-columns:1fr}.file-guide-card{padding:22px}.file-guide-tree{font-size:12px}}
 
 .custom-section,.backup-section{background:#111115;border-block:1px solid #ffffff12}.example-panel{margin-top:20px;padding:26px;border:1px solid var(--border);border-radius:16px;background:#141419}.example-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.example-grid div{padding:14px;background:#202027;border-radius:8px}.example-grid small{display:block;color:var(--muted)}.example-panel p{margin:16px 0 0;color:var(--muted)}.project-card{display:flex;align-items:center;gap:22px;padding:28px;border:1px solid var(--border);border-radius:16px;background:var(--panel)}.project-card .omega{flex-shrink:0;width:64px;height:64px;font-size:42px}.project-card p{margin:0;color:var(--muted)}.project-card h3{margin-bottom:8px}.project-card .button{margin-left:auto;white-space:nowrap}.hero-visual img{width:min(100%,440px);border-radius:24px}.section{scroll-margin-top:145px}@media(max-width:680px){.example-grid{grid-template-columns:1fr 1fr}.project-card{flex-wrap:wrap}.project-card .button{margin-left:0;width:100%}.hero-visual img{width:min(75%,300px)}.nav nav{font-size:12px}.eyebrow{letter-spacing:1px;font-size:10px}}
+
+/* OmegaComments: harmoniza o widget com o site e preserva a largura do Turnstile. */
+#comentarios{scroll-margin-top:145px}
+#comentarios.oc-widget h2{letter-spacing:-.4px}
+@media(max-width:365px){
+  #comentarios.oc-widget{
+    width:max(312px,calc(100% - 30px));
+    max-width:calc(100% - 8px);
+    padding-inline:clamp(5px,calc((100vw - 342px)/2 + 5px),16px);
+  }
+}
